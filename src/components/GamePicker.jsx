@@ -118,6 +118,13 @@ const GAMES = [
     description: 'Slide & merge tiles to reach the 2048 tile',
     color: '#f65e3b',
   },
+  {
+    id: 'tictactoe',
+    emoji: '⭕',
+    name: 'Tic-Tac-Toe',
+    description: 'Two players battle for three in a row',
+    color: '#ff2d55',
+  },
 ]
 
 export default function GamePicker({ onGameSelect }) {
