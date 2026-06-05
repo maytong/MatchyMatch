@@ -118,6 +118,13 @@ const GAMES = [
     description: 'Slide & merge tiles to reach the 2048 tile',
     color: '#f65e3b',
   },
+  {
+    id: 'mayze',
+    emoji: '🐝',
+    name: 'MaYze Runner',
+    description: 'Navigate the maze — find your way to the finish!',
+    color: '#ff9f0a',
+  },
 ]
 
 export default function GamePicker({ onGameSelect }) {
